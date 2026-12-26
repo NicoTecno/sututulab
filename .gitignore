@@ -1,0 +1,16 @@
+node_modules
+dist
+*.log
+
+node_modules/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.pem
+*.key
+*serviceAccount*.json
+*adminsdk*.json
+local.properties
+.claude/
